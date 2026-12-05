@@ -33,7 +33,10 @@
 			let res = 0;
 			let af = Object.values(a)[field];
 			let bf = Object.values(b)[field];
-			if (af > bf) {
+			if (field === 0) {
+				// ignore capitalization for team names
+				res = String(af).localeCompare(String(bf), undefined, { sensitivity: 'base' });
+			} else if (af > bf) {
 				res = 1;
 			} else if (af < bf) {
 				res = -1;
