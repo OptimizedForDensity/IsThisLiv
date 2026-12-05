@@ -26,6 +26,7 @@
 		['/managers', '>Managers'],
 		['/records', 'Records/Stats'],
 		['/ff', 'Fantasy League'],
+		['/matrix', 'Group Matrix'],
 		['/files','Files'],
 		//['/booru/','Booru'],
 		['https://implyingrigged.info/', 'Wiki'],
